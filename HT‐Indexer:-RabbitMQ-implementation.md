@@ -26,7 +26,7 @@
 
 * Both classes should reuse the logic to:
 
-* * Create the queue infrastructure
+ * Create the queue infrastructure
 
 * Check if the queue _is_ready()_
 
