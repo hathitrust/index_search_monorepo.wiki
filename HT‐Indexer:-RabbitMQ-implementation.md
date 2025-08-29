@@ -40,21 +40,14 @@
 
 > * Create a class **ChannelCreator** to manage channels and connections. [Jira Ticket](https://hathitrust.atlassian.net/jira/software/c/projects/ETT/boards/242?selectedIssue=ETT-125)
 
->* QueueProducer:
+> * QueueProducer will have one TCP/IP connection and create several channels using the same connection. It will have the queue_setup and the
+queue parameters.
 
-channel_creator
+> * When _queue_producer_ is initialized - _init()_ method - we check if the queue was created, if created, ok, otherwise create_queue_setup.
 
-TCP IP connection
+> * Before publishing a document, we will check if a channel exists; if it exists, then publish; otherwise, a new channel should be created. 
 
-Create several channels using the same connection
-
-queue_setup
-
-queue parameters
-
-When queue_producer is inicialized - init() method - we check if the queue was created, if created ok, otherwise create_queue_setup.
-
-Before publish a document we will check if channel exist, if exist then publish, otherwise a new channel should be created. We will use the queue_reconnect() method to ensure a new channel is created and this channel is updated on the queue_producer instance.
+> * We will use the _queue_reconnect()_ method to ensure a new channel is created and this channel is updated on the queue_producer instance.
 
 ## References and tutorials
 
