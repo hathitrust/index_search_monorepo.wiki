@@ -22,7 +22,7 @@
 
 - QueueProducer → _publish_messages()_
 
-- QueueConsumer → 
+- QueueConsumer → _consume_messages()_
 
 - Both classes should reuse the logic to:
 
@@ -51,8 +51,9 @@ queue parameters.
 
 # HT_Indexer - queue message Class diagram
 
-![alt](url)image-20250828-201511.png
-Miro board: https://miro.com/app/board/uXjVM1-Swlw=/?moveToWidget=3458764638694661999&cot=14Connect your Miro account 
+![ht-indexer queue classes diagram](https://github.com/hathitrust/index_search_monorepo/blob/ETT-125-queue_config_parameters/app/ht_indexer/documentation/queue_classes_diagram.jpg)
+
+**Miro board**: https://miro.com/app/board/uXjVM1-Swlw=/?moveToWidget=3458764638694661999&cot=14Connect your Miro account 
 
 **ChannelCreator**
 
