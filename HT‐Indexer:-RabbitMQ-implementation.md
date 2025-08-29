@@ -1,20 +1,16 @@
 ## RabbitMQ official website: [Installing RabbitMQ | RabbitMQ](https://www.rabbitmq.com/docs/download) 
 
-### Initial requirements and decisions
+# Initial requirements and decisions
 
-**1) We dockerize the application**
-
+**1. We dockerize the application**
 `docker run -it --rm --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3.13-management`
 
-**2)First iteration, we will use the pattern RPC (Remote Procedure Call)
-
-**3)Python client: Python client recommended by the RabbitMQ team: Pika 1.3.2
+**2. First iteration, we will use the pattern RPC (Remote Procedure Call)**
+**3. Python client: Python client recommended by the RabbitMQ team: Pika 1.3.2**
 
 **4) Protocol for messaging: AMQP 0.9.1 
 
-
-
-
+### Initial requirements
 A QueueProducer and a QueueConsumer class need:
 
 a TCP connection
