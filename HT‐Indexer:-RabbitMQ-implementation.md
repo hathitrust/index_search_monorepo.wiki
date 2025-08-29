@@ -12,9 +12,9 @@
 4. Protocol for messaging: **AMQP 0.9.1** 
 
 ### Initial requirements
-* A **QueueProducer** and a **QueueConsumer** class need:
+- A **QueueProducer** and a **QueueConsumer** class need:
 
-* One TCP connection per process accessing the queue.
+* * One TCP connection per process accessing the queue.
 
 * 1 or * channels 
 
