@@ -5,35 +5,42 @@
 **1. We dockerize the application**
 `docker run -it --rm --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3.13-management`
 
-**2. First iteration, we will use the pattern RPC (Remote Procedure Call)**
-**3. Python client: Python client recommended by the RabbitMQ team: Pika 1.3.2**
+2. First iteration, we will use the **pattern RPC (Remote Procedure Call)**
 
-**4) Protocol for messaging: AMQP 0.9.1 
+3. Python client: Python client recommended by the RabbitMQ team: **Pika 1.3.2**
+
+4. Protocol for messaging: **AMQP 0.9.1** 
 
 ### Initial requirements
-A QueueProducer and a QueueConsumer class need:
+* A **QueueProducer** and a **QueueConsumer** class need:
 
-a TCP connection
+* One TCP connection per process accessing the queue.
 
-1 or * channels 
+* 1 or * channels 
 
-a queue_setup (exchanges, binds, dead-letter queue)
+* a queue_setup (exchanges, binds, dead-letter queue)
 
-QueueProducer → publish_messages()
+* QueueProducer → _publish_messages()_
 
-QueueConsumer → consume_messages()
+* QueueConsumer → 
 
-Both class should reuse the logic to:
+* Both classes should reuse the logic to:
 
-create the queue infrastructure
+> * Create the queue infrastructure
 
-Check if queue is_ready
+> * Check if the queue _is_ready()_
 
-Reconnect if something went wrong 
+> * Reconnect if something went wrong 
 
-The queue_setup consist on receives parameter to create the queue, the exchanges and the dead-letter queue. I’ll create a YML file with the queue set up for QueueConsumer and QueueProducer. I should create a class to transform a YML file into the attributes to initialize the queue. I want to have the class ChannelCreator to manage channels and connections. [Jira Ticket](https://hathitrust.atlassian.net/jira/software/c/projects/ETT/boards/242?selectedIssue=ETT-125)
+> * The **queue_setup** consists of receiving parameters to create the queue, the exchanges, and the dead-letter queue. 
 
-QueueProducer:
+> * Create a YAML file with the queue set up for QueueConsumer and QueueProducer. 
+
+> * Create a class to transform a YAML file into the attributes to initialize the queue. 
+
+> * Create a class **ChannelCreator** to manage channels and connections. [Jira Ticket](https://hathitrust.atlassian.net/jira/software/c/projects/ETT/boards/242?selectedIssue=ETT-125)
+
+>* QueueProducer:
 
 channel_creator
 
