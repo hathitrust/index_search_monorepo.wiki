@@ -26,11 +26,11 @@
 
 * Both classes should reuse the logic to:
 
-> * Create the queue infrastructure
+ * Create the queue infrastructure
 
-> * Check if the queue _is_ready()_
+* Check if the queue _is_ready()_
 
-> * Reconnect if something went wrong 
+* Reconnect if something went wrong 
 
 > * The **queue_setup** consists of receiving parameters to create the queue, the exchanges, and the dead-letter queue. 
 
