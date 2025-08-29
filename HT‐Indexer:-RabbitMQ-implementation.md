@@ -241,31 +241,31 @@ In RabbitMQ documentation, say that basic.get request is expensive, however in m
 
 * Documentation about Consumer Acknowledgements: [Consumer Acknowledgements and Publisher Confirms | RabbitMQ](https://www.rabbitmq.com/docs/confirms) 
 
-* Different RabbitMQ implementations: [RabbitMQ Tutorials | RabbitMQ](https://www.rabbitmq.com/tutorials) 
-
-- RabbitMQ implementations that we could try: 
-
- - [Using the Blocking Connection with connection recovery with multiple hosts — pika 1.3.2 documentation](https://pika.readthedocs.io/en/stable/examples/blocking_consume_recover_multiple_hosts.html) 
-
- - Interesting implementation of Consumer Acknowledgements:
-
-  - [How to requeue the messages when the spider has error with scrapy and Rabbitmq (pika)](https://stackoverflow.com/questions/66380032/how-to-requeue-the-messages-when-the-spider-has-error-with-scrapy-and-rabbitmq) 
-
- - [pika/examples/blocking_consume_recover_multiple_hosts.py at main · pika/pika](https://github.com/pika/pika/blob/main/examples/blocking_consume_recover_multiple_hosts.py) 
-
 * Discussion to interrupt the start_consuming thread: [interrupt thread with start_consuming method of pika](https://stackoverflow.com/questions/32220057/interrupt-thread-with-start-consuming-method-of-pika) 
 
-- Example of strategies to use RabbitMQ to temporarily move messages into the queue and retrieve later: 
+* [How to Run Benchmarks | RabbitMQ](https://www.rabbitmq.com/blog/2020/06/04/how-to-run-benchmarks#some-common-impacts-on-performance)
 
- - [Re-Enqueuing with Delay in RabbitMQ with Pika](https://deepakjoseph08.medium.com/re-enqueuing-with-delay-in-rabbitmq-with-pika-d30797056468) 
+### Different RabbitMQ implementations: 
 
- - [How to create a delayed queue in RabbitMQ?](https://stackoverflow.com/questions/17014584/how-to-create-a-delayed-queue-in-rabbitmq) 
+* [RabbitMQ Tutorials | RabbitMQ](https://www.rabbitmq.com/tutorials) 
 
-**Dead letter exchanges explanation**:
+* [Using the Blocking Connection with connection recovery with multiple hosts — pika 1.3.2 documentation](https://pika.readthedocs.io/en/stable/examples/blocking_consume_recover_multiple_hosts.html) 
 
- - [FAQ: When and how to use the RabbitMQ Dead Letter Exchange - CloudAMQP](https://www.cloudamqp.com/blog/when-and-how-to-use-the-rabbitmq-dead-letter-exchange.html) 
+* Interesting implementation of Consumer Acknowledgements: [How to requeue the messages when the spider has error with scrapy and Rabbitmq (pika)](https://stackoverflow.com/questions/66380032/how-to-requeue-the-messages-when-the-spider-has-error-with-scrapy-and-rabbitmq) 
 
- - https://www.rabbitmq.com/docs/dlx#overview
+* [pika/examples/blocking_consume_recover_multiple_hosts.py at main · pika/pika](https://github.com/pika/pika/blob/main/examples/blocking_consume_recover_multiple_hosts.py) 
+
+### Example of strategies to use RabbitMQ to temporarily move messages into the queue and retrieve later 
+
+* [Re-Enqueuing with Delay in RabbitMQ with Pika](https://deepakjoseph08.medium.com/re-enqueuing-with-delay-in-rabbitmq-with-pika-d30797056468) 
+
+* How to create a delayed queue in RabbitMQ?](https://stackoverflow.com/questions/17014584/how-to-create-a-delayed-queue-in-rabbitmq) 
+
+### Dead letter exchanges explanation
+
+ * [FAQ: When and how to use the RabbitMQ Dead Letter Exchange - CloudAMQP](https://www.cloudamqp.com/blog/when-and-how-to-use-the-rabbitmq-dead-letter-exchange.html) 
+
+ * https://www.rabbitmq.com/docs/dlx#overview
 
 ### basic.consume vs basic.get
 * [FAQ: RabbitMQ Basic Consumer vs. RabbitMQ Basic Get - CloudAMQP](https://www.cloudamqp.com/blog/rabbitmq-basic-consume-vs-rabbitmq-basic-get.html) 
@@ -278,7 +278,6 @@ In RabbitMQ documentation, say that basic.get request is expensive, however in m
 
 * [Are there disadvantages of using channel.Get() over channel.Consume()?](https://stackoverflow.com/questions/17163252/are-there-disadvantages-of-using-channel-get-over-channel-consume) 
 
-* [How to Run Benchmarks | RabbitMQ](https://www.rabbitmq.com/blog/2020/06/04/how-to-run-benchmarks#some-common-impacts-on-performance)
 
 ### Python-focused client libraries
 * [Code Design: resend a message to Rabbit from try except block](https://stackoverflow.com/questions/17864616/code-design-resend-a-message-to-rabbit-from-try-except-block) 
@@ -287,7 +286,7 @@ In RabbitMQ documentation, say that basic.get request is expensive, however in m
 
 * [Python and RabbitMQ - Best way to listen to consume events from multiple channels?](https://stackoverflow.com/questions/28550140/python-and-rabbitmq-best-way-to-listen-to-consume-events-from-multiple-channel) 
 
-## Use some asynchronous framework:
+### Use some asynchronous framework:
 
 * Example using tornado [An asynchronous RabbitMQ client in Python](https://fenga.medium.com/an-asynchronous-rabbitmq-client-in-python-274a310858a1) 
 
