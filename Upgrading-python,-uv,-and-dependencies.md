@@ -1,5 +1,3 @@
-# Upgrading python, uv and dependencies
-
 Every January, we need to upgrade the python version to the latest version. When we upgrade the python version, we 
 also need to upgrade the dependencies of the project to ensure that they are compatible with the new python version.
 
